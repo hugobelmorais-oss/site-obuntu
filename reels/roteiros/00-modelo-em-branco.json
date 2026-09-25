@@ -1,0 +1,12 @@
+{
+  "titulo": "Modelo para copiar",
+  "perfil": "@obuntu.ufpb",
+  "cores": { "fundo": "#1d2b64", "fundo2": "#0d1433", "destaque": "#ff6b6b", "texto": "#ffffff" },
+  "cenas": [
+    { "tipo": "gancho", "texto": "Uma pergunta ou afirmação *surpreendente* aqui", "duracao": 3 },
+    { "tipo": "texto", "titulo": "Contexto", "texto": "Explique o conceito em *uma frase curta*.", "duracao": 4 },
+    { "tipo": "numero", "numero": "42%", "legenda": "um dado que *impressiona*", "duracao": 4 },
+    { "tipo": "lista", "titulo": "3 pontos", "itens": ["Primeiro ponto", "Segundo ponto", "Terceiro ponto"], "duracao": 5 },
+    { "tipo": "cta", "texto": "*Salve* este vídeo e mande para um colega", "acao": "Siga para mais", "duracao": 4 }
+  ]
+}

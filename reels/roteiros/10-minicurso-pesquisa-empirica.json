@@ -1,0 +1,16 @@
+{
+  "titulo": "Como não fazer uma monografia jurídica",
+  "perfil": "@hugobelmorais",
+  "cores": { "fundo": "#5a1e0f", "fundo2": "#240a04", "destaque": "#ffc857", "texto": "#ffffff" },
+  "musica": "trilha-teste.wav",
+  "cenas": [
+    { "tipo": "gancho", "texto": "Sua monografia de Direito começa pelo *Código de Hamurabi?*", "duracao": 3.5 },
+    { "tipo": "texto", "titulo": "O formato-padrão", "texto": "Histórico do conceito, lei, jurisprudência, conclusão. E o *conflito real* fica de fora.", "duracao": 5 },
+    { "tipo": "texto", "titulo": "O que é pesquisar?", "texto": "Um trabalho *sistematizado* sobre algo que *não conhecemos*, queremos conhecer e ainda não temos a resposta.", "duracao": 5.5 },
+    { "tipo": "texto", "titulo": "Pesquisa empírica", "texto": "É quando o problema exige *criar dados* que ainda não existem, e não só articular teorias.", "duracao": 5 },
+    { "tipo": "lista", "titulo": "Como coletar dados", "itens": ["Análise de processos", "Entrevistas", "Observação in loco", "Oficinas com os pesquisados", "Arte, música e literatura"], "duracao": 6.5 },
+    { "tipo": "numero", "numero": "32%", "legenda": "da turma do minicurso escolheu pesquisar *agrotóxicos e conflitos socioambientais*", "duracao": 5 },
+    { "tipo": "texto", "titulo": "A pista", "texto": "Nem empirismo acrítico, nem teoricismo formalista. *A realidade não é, está sendo.*", "duracao": 5 },
+    { "tipo": "cta", "texto": "Qual seria a *sua* pergunta de pesquisa? *Comente!*", "acao": "Siga @hugobelmorais", "duracao": 4.5 }
+  ]
+}

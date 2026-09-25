@@ -1,0 +1,14 @@
+{
+  "titulo": "Por que pescadores viram quilombolas?",
+  "perfil": "@hugobelmorais",
+  "cores": { "fundo": "#0b3d3a", "fundo2": "#06201f", "destaque": "#f5b700", "texto": "#ffffff" },
+  "cenas": [
+    { "tipo": "gancho", "texto": "Por que comunidades de *pescadores* estão se reconhecendo como *quilombo*?", "duracao": 3.5 },
+    { "tipo": "texto", "titulo": "O problema", "texto": "A pesca artesanal *não garante* território. O pescador trabalha no mangue, mas não é dono dele.", "duracao": 5 },
+    { "tipo": "texto", "titulo": "A saída", "texto": "O *art. 68 do ADCT* garante aos quilombolas a *propriedade coletiva e definitiva* da terra.", "duracao": 5 },
+    { "tipo": "numero", "numero": "1,32 mi", "legenda": "de quilombolas no Brasil, segundo o *Censo 2022*", "duracao": 4 },
+    { "tipo": "lista", "titulo": "Quem pressiona", "itens": ["Especulação imobiliária", "Carcinicultura", "Indústria e portos", "Áreas militares"], "duracao": 6 },
+    { "tipo": "texto", "titulo": "O impasse", "texto": "O título cobre a *terra*, mas não as *águas*. E para essas comunidades, *o rio é território*.", "duracao": 5.5 },
+    { "tipo": "cta", "texto": "Você conhecia essa luta? *Comente* e *salve* para a próxima aula.", "acao": "Siga para mais", "duracao": 4 }
+  ]
+}
