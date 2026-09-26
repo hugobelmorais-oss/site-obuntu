@@ -1,6 +1,7 @@
 # Pauta de Reels do OBUNTU
 
-Ideias de vídeos a partir do material do site. As marcadas com ✅ já têm roteiro em `roteiros/`.
+Ideias de vídeos a partir do material do site e das artes de stories do último ano
+(ver [`IDENTIDADE-VISUAL.md`](IDENTIDADE-VISUAL.md)). As marcadas com ✅ já têm roteiro em `roteiros/`.
 Para transformar uma ideia em roteiro, peça ao Claude Code: *"Escreva o roteiro da ideia 7 da pauta"*.
 
 ## Série 1 — Agenda: Simpósio 05 Anos (29 e 30/10/2026)
@@ -42,9 +43,25 @@ Para transformar uma ideia em roteiro, peça ao Claude Code: *"Escreva o roteiro
 | 18 | Seleção de extensionistas | "Estuda Direito, Geografia, Sociologia ou Arquitetura na UFPB?" | Texto + chamada |
 | 19 | Parcerias (MPF, DPU, CPT, AMPC, Garças do Sanhauá…) | "Ninguém faz isso sozinho." | Lista animada |
 
+## Série 5 — A partir do que já sai nos stories
+
+Os stories mostram formatos que já funcionam para o projeto. Estas ideias os levam para o Reels,
+que alcança quem ainda não segue o perfil.
+
+| # | Ideia | Gancho sugerido | Formato |
+|---|---|---|---|
+| 20 | "Quem faz o OBUNTU": um Reel por eixo (Porto do Capim, CPT, agrário) | "Eles estudam Direito e Jornalismo. E passam a semana no território." | Fotos dos membros (com autorização) |
+| 21 | Resumo de evento em 20 s (ex.: Lançamento do Caderno de Conflitos no Campo) | "O que rolou no lançamento do Caderno de Conflitos no Campo?" | 3 fotos + 3 frases |
+| 22 | Dados do Caderno de Conflitos no Campo da CPT | "Quantos conflitos no campo a Paraíba registrou no último ano?" | Números animados (dados da CPT) |
+| 23 | Datas de memória (ex.: 60 anos do golpe de 1964) | "Para que não se esqueça, para que nunca mais aconteça." | Texto sóbrio, fundo bordô |
+| 24 | Bastidores: a reunião ordinária | "Como um projeto de extensão se organiza por dentro?" | Gravação de tela da reunião |
+| 25 | Indicações (destaque "Indicações") | "3 leituras para entender conflitos territoriais." | Capas dos livros + lista |
+| 26 | Um dia de campo em Canaã | "Nossa sala de aula hoje foi debaixo desta árvore." | Vídeo gravado + legendas |
+| 27 | Certificados e chamadas rápidas | "Certificados liberados! Link na bio." | Reel de 6 s, sem narração |
+
 ## Sugestão de calendário até o simpósio
 
-- **Semana 1:** ideias 1, 10 e 5
+- **Semana 1:** ideias 1, 10 e 5 (os três já têm roteiro e vídeo)
 - **Semana 2:** ideias 3, 6 e 2 (7 dias antes)
 - **Semana do evento:** ideia 2 (1 dia antes) e 4 (no dia)
 - **Depois:** séries 2, 3 e 4, com dois ou três vídeos por semana

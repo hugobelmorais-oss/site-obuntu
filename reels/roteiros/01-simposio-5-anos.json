@@ -1,11 +1,13 @@
 {
   "titulo": "Simpósio 05 anos do OBUNTU",
   "perfil": "@obuntu.ufpb",
-  "logo": "logo-obuntu.svg",
-  "cores": { "fundo": "#1a3c7a", "fundo2": "#0a1f44", "destaque": "#60a5fa", "texto": "#ffffff" },
+  "estilo": "obuntu",
+  "logo": "logo-obuntu-circulo.png",
+  "cores": { "fundo": "#162463", "fundo2": "#0d1848", "destaque": "#ff914d", "texto": "#ffffff" },
   "cenas": [
     { "tipo": "gancho", "texto": "Há *5 anos* a universidade vai aonde o conflito *acontece*.", "duracao": 3.5 },
     { "tipo": "texto", "titulo": "O OBUNTU", "texto": "Observatório de *conflitos territoriais* da UFPB: pesquisa, extensão e *assessoria jurídica popular*.", "duracao": 5 },
+    { "tipo": "foto", "arquivo": "fotos/canaa-dia-de-campo.jpg", "legenda": "Dia de campo na *comunidade Canaã*", "duracao": 4 },
     { "tipo": "lista", "titulo": "Onde atuamos", "itens": ["Porto do Capim", "Comunidade de Canaã", "CPT e Assentamento Almir Muniz"], "duracao": 5.5 },
     { "tipo": "numero", "numero": "29 e 30/10", "legenda": "*Simpósio 05 Anos do OBUNTU* no CCJ/UFPB, em formato híbrido", "duracao": 5 },
     { "tipo": "lista", "titulo": "Programação", "itens": ["Rodas de conversa", "Mesa de abertura", "Lançamento do livro", "Exposição de produtos"], "duracao": 5.5 },

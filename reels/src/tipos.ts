@@ -1,18 +1,30 @@
 // Estrutura de um roteiro. Cada arquivo em roteiros/*.json segue este formato.
 // Em qualquer texto, palavras entre *asteriscos* aparecem destacadas na cor de destaque.
 
-export type Cena =
-  | { tipo: "gancho"; texto: string; duracao?: number }
-  | { tipo: "texto"; titulo?: string; texto: string; duracao?: number }
-  | { tipo: "numero"; numero: string; legenda: string; duracao?: number }
-  | { tipo: "lista"; titulo: string; itens: string[]; duracao?: number }
-  | { tipo: "cta"; texto: string; acao?: string; duracao?: number };
+// Campos que qualquer cena aceita
+type CenaBase = {
+  duracao?: number;
+  // Cor de fundo só desta cena (ex.: "#5c0a16", o bordô dos stories, para cenas mais sóbrias)
+  fundo?: string;
+};
+
+export type Cena = CenaBase &
+  (
+    | { tipo: "gancho"; texto: string }
+    | { tipo: "texto"; titulo?: string; texto: string }
+    | { tipo: "numero"; numero: string; legenda: string }
+    | { tipo: "lista"; titulo: string; itens: string[] }
+    | { tipo: "foto"; arquivo: string; legenda?: string }
+    | { tipo: "cta"; texto: string; acao?: string }
+  );
 
 export type Roteiro = {
   titulo: string;
   perfil: string;
+  // "obuntu" aplica a identidade visual dos stories do projeto (fontes, gaivotas, arame farpado)
+  estilo?: "obuntu";
   cores?: { fundo?: string; fundo2?: string; destaque?: string; texto?: string };
-  // Imagem opcional dentro de public/ exibida no topo, ao lado do perfil (ex.: "logo-obuntu.svg")
+  // Imagem opcional dentro de public/ exibida no topo, ao lado do perfil (ex.: "logo-obuntu-circulo.png")
   logo?: string;
   // Arquivo de áudio opcional dentro de public/ (ex.: "musica.mp3")
   musica?: string;
@@ -27,6 +39,7 @@ const DURACAO_PADRAO: Record<Cena["tipo"], number> = {
   texto: 5,
   numero: 4,
   lista: 6,
+  foto: 4,
   cta: 4,
 };
 

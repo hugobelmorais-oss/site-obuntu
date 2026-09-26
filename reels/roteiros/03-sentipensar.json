@@ -1,15 +1,17 @@
 {
   "titulo": "Como o OBUNTU pesquisa: o sentipensar",
   "perfil": "@obuntu.ufpb",
-  "logo": "logo-obuntu.svg",
-  "cores": { "fundo": "#1e4fa8", "fundo2": "#0a1f44", "destaque": "#fde68a", "texto": "#ffffff" },
+  "estilo": "obuntu",
+  "logo": "logo-obuntu-circulo.png",
+  "cores": { "fundo": "#162463", "fundo2": "#0d1848", "destaque": "#ff914d", "texto": "#ffffff" },
   "cenas": [
     { "tipo": "gancho", "texto": "E se a pesquisa *devolvesse* algo para quem é pesquisado?", "duracao": 3.5 },
     { "tipo": "texto", "titulo": "Ubuntu", "texto": "*Eu sou porque nós somos.* Um conceito africano que orienta todo o projeto.", "duracao": 4.5 },
     { "tipo": "lista", "titulo": "O ciclo em campo", "itens": ["Escuta ativa", "Intervenção", "Sistematização"], "duracao": 5 },
+    { "tipo": "foto", "arquivo": "fotos/oficina-mapa.jpg", "legenda": "Conhecimento construído *junto* com a comunidade", "duracao": 4 },
     { "tipo": "texto", "titulo": "O ciclo duplo", "texto": "Cada visita deve *entregar valor à comunidade* e *trazer dados à universidade*.", "duracao": 5 },
     { "tipo": "texto", "titulo": "Sentipensar", "texto": "Unir *afeto*, *escuta* e *rigor teórico* na produção de conhecimento.", "duracao": 4.5 },
-    { "tipo": "texto", "texto": "\"Ninguém caminha sem aprender a *fazer o caminho caminhando*.\" Paulo Freire", "duracao": 5 },
+    { "tipo": "texto", "texto": "\"Ninguém caminha sem aprender a *fazer o caminho caminhando*.\" Paulo Freire", "duracao": 5, "fundo": "#5c0a16" },
     { "tipo": "cta", "texto": "Estuda na UFPB? *Faça parte* do OBUNTU.", "acao": "Siga @obuntu.ufpb", "duracao": 4.5 }
   ]
 }

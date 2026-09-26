@@ -1,7 +1,8 @@
 # Reels do OBUNTU
 
 Pasta de produção de vídeos curtos para o Instagram do projeto (**@obuntu.ufpb**).
-A pauta com ideias de vídeos a partir do material do site está em [`IDEIAS.md`](IDEIAS.md).
+A pauta com ideias de vídeos está em [`IDEIAS.md`](IDEIAS.md), e o guia visual extraído dos stories
+em [`IDENTIDADE-VISUAL.md`](IDENTIDADE-VISUAL.md).
 
 > Esta pasta não aparece na navegação do site. Como o repositório é público, os roteiros ficam visíveis no GitHub.
 
@@ -38,10 +39,19 @@ Palavras entre `*asteriscos*` aparecem na cor de destaque.
 | `texto` | `titulo` (opcional), `texto` | Uma ideia por cena |
 | `numero` | `numero`, `legenda` | Um dado de impacto |
 | `lista` | `titulo`, `itens` | Até 4 ou 5 itens curtos |
+| `foto` | `arquivo`, `legenda` (opcional) | Foto em moldura branca, com zoom lento |
 | `cta` | `texto`, `acao` (opcional) | Chamada final: seguir, salvar, comentar |
 
-Todas aceitam `duracao` (em segundos). Também dá para mudar `cores`, o `perfil` (@ que aparece no topo)
-e o `logo` (imagem em `public/`, ex.: `"logo": "logo-obuntu.svg"`).
+Todas aceitam `duracao` (em segundos) e `fundo` (cor de fundo só daquela cena, ex.: `"#5c0a16"`).
+Com `"estilo": "obuntu"`, o vídeo usa a identidade dos stories: fontes Bebas Neue e Open Sans, gaivotas e arame farpado.
+Também dá para mudar `cores`, o `perfil` (@ que aparece no topo)
+e o `logo` (imagem em `public/`, ex.: `"logo": "logo-obuntu-circulo.png"`).
+
+### Fotos
+
+Salve as fotos em `public/fotos/` e use `"arquivo": "fotos/nome.jpg"` na cena. **Essa pasta não vai para o
+repositório**, porque ele é público e as fotos mostram pessoas e comunidades. Guarde as fotos no Drive do projeto
+e copie para `public/fotos/` no computador onde for gerar os vídeos. Se faltar alguma, o `npm run render` avisa.
 
 ### Música
 

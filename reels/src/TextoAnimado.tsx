@@ -11,7 +11,8 @@ export const TextoAnimado: React.FC<{
   peso?: number;
   inicio?: number;
   framesPorPalavra?: number;
-}> = ({ texto, cores, tamanho, peso = 800, inicio = 0, framesPorPalavra = 3 }) => {
+  fonte?: string;
+}> = ({ texto, cores, tamanho, peso = 800, inicio = 0, framesPorPalavra = 3, fonte }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
 
@@ -28,6 +29,7 @@ export const TextoAnimado: React.FC<{
   return (
     <div
       style={{
+        fontFamily: fonte,
         fontSize: tamanho,
         fontWeight: peso,
         lineHeight: 1.18,

@@ -1,3 +1,5 @@
 node_modules/
 out/
 public/trilha-teste.wav
+# Fotos de pessoas e comunidades: ficam só no computador/Drive, nunca no repositório público
+public/fotos/
